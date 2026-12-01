@@ -1,2 +1,59 @@
-<taf-app:container:ghcr.io/taffish/medaka:2.2.2-r1>
+<shell>
+# Expose verified storage only; upstream retains model/alias selection.
+taf_medaka_mount() {
+    case "${TAFFISH_MEDAKA_MODEL_AUTO_MOUNT:-1}" in
+        0) printf -- '--env=TAFFISH_ENV=TAFFISH'; return ;;
+        1) ;;
+        *) printf >&2 'taf-medaka: MODEL_AUTO_MOUNT must be 0 or 1\n'
+           printf -- '--taf-medaka-invalid-resource'; return ;;
+    esac
+    taf_medaka_root="${TAFFISH_MEDAKA_MODEL_PATH:-}"
+    if test "${TAFFISH_MEDAKA_MODEL_PATH+x}" != x; then
+        for taf_medaka_path in "${HOME}/.local/share/taffish/models/medaka/medaka-2.3.0-31e396157d6e" /usr/local/share/taffish/models/medaka/medaka-2.3.0-31e396157d6e /opt/taffish/models/medaka/medaka-2.3.0-31e396157d6e; do
+            if test -e "$taf_medaka_path" || test -L "$taf_medaka_path"; then taf_medaka_root="$taf_medaka_path"; break; fi
+        done
+        if test -z "$taf_medaka_root"; then printf -- '--env=TAFFISH_ENV=TAFFISH'; return; fi
+    fi
+    taf_medaka_ok=1
+    if ! test -d "$taf_medaka_root"; then taf_medaka_ok=0; else
+        taf_medaka_root="$(CDPATH= cd "$taf_medaka_root" && pwd -P)"
+        case "$taf_medaka_root" in *:*|*,*) taf_medaka_ok=0 ;; esac
+        if ! command -v python3 >/dev/null 2>&1; then
+            printf >&2 'taf-medaka: discovery needs host Python 3; disable it and verify inside the container before a manual bind.\n'
+            taf_medaka_ok=0
+        elif ! python3 -I -B "::*LOADDIR*::/resource_validation.py" "$taf_medaka_root"; then
+            taf_medaka_ok=0
+        fi
+    fi
+    if test "$taf_medaka_ok" != 1; then
+        printf >&2 'taf-medaka: invalid/unprepared model root: %s; verify with medaka-models --verify or select MODEL_PATH; MODEL_AUTO_MOUNT=0 permits explicit setup/manual paths.\n' "$taf_medaka_root"
+        printf -- '--taf-medaka-invalid-resource'; return
+    fi
+    if test "$1" = apptainer; then
+        printf -- '--bind=%s:/medaka-models:ro' "$taf_medaka_root"
+    else
+        printf -- '--volume=%s:/medaka-models:ro' "$taf_medaka_root"
+    fi
+}
+taf_medaka_install_mount() {
+    taf_medaka_install="${TAFFISH_MEDAKA_MODEL_INSTALL_ROOT:-}"
+    if test "${TAFFISH_MEDAKA_MODEL_INSTALL_ROOT+x}" != x; then
+        printf -- '--env=TAFFISH_ENV=TAFFISH'; return
+    fi
+    if ! test -d "$taf_medaka_install"; then
+        printf >&2 'taf-medaka: MODEL_INSTALL_ROOT must be an existing writable host parent directory\n'
+        printf -- '--taf-medaka-invalid-install-root'; return
+    fi
+    taf_medaka_install="$(CDPATH= cd "$taf_medaka_install" && pwd -P)"
+    case "$taf_medaka_install" in *:*|*,*)
+        printf >&2 'taf-medaka: install path cannot contain colon or comma\n'
+        printf -- '--taf-medaka-invalid-install-root'; return ;;
+    esac
+    if test "$1" = apptainer; then
+        printf -- '--bind=%s:/model-install' "$taf_medaka_install"
+    else
+        printf -- '--volume=%s:/model-install' "$taf_medaka_install"
+    fi
+}
+<taf-app:container:ghcr.io/taffish/medaka:2.3.0-r1$@[docker: --user=$(id -u):$(id -g)][podman: --userns=keep-id --user=$(id -u):$(id -g)][docker/podman: "$(taf_medaka_install_mount docker)"][apptainer: "$(taf_medaka_install_mount apptainer)"][docker/podman: "$(taf_medaka_mount docker)"][apptainer: "$(taf_medaka_mount apptainer)"]>
 medaka ::*ARGV*::

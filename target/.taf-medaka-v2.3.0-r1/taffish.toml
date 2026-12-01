@@ -1,0 +1,48 @@
+[package]
+name = "medaka"
+kind = "tool"
+version = "2.3.0"
+release = 1
+license = "Apache-2.0"
+main = "src/main.taf"
+
+[repository]
+url = "https://github.com/taffish/medaka"
+
+[command]
+name = "taf-medaka"
+
+[runtime]
+pipe = true
+command_mode = true
+
+[container]
+image = "ghcr.io/taffish/medaka:2.3.0-r1"
+dockerfile = "docker/Dockerfile"
+build_platforms = "linux/amd64,linux/arm64"
+
+[meta]
+domain = "bio"
+categories = ["long-read", "nanopore", "polishing", "variant-calling", "deep-learning"]
+keywords = ["medaka", "Oxford Nanopore", "ONT", "consensus", "polishing", "PyTorch", "CPU"]
+description = "Medaka 2.3.0 CPU runtime for ONT research-data polishing and haploid variant calling, with four bundled models and explicit verified shared-model preparation."
+
+[upstream]
+name = "medaka"
+type = "github"
+repo = "nanoporetech/medaka"
+homepage = "https://github.com/nanoporetech/medaka"
+repository = "https://github.com/nanoporetech/medaka"
+release_url = "https://github.com/nanoporetech/medaka/releases/tag/v2.3.0"
+downloads = "https://pypi.org/project/medaka/2.3.0/; https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75"
+version = "2.3.0"
+license = "Oxford Nanopore Technologies PLC. Public License Version 2.0"
+citation = "Oxford Nanopore Technologies. medaka: Sequence correction provided by ONT Research."
+watch = "tags"
+strip_prefix = "v"
+
+[smoke]
+backend = "docker"
+timeout = 600
+exist = ["medaka", "medaka_consensus", "medaka_consensus_joint", "medaka_variant", "medaka_counts", "medaka_data_path", "medaka_version_report", "mini_align", "python", "python3", "samtools", "minimap2", "bcftools", "bgzip", "tabix", "bash", "sh", "medaka-models", "taf-medaka-smoke"]
+test = ["taf-medaka-smoke identity", "taf-medaka-smoke help", "taf-medaka-smoke models", "taf-medaka-smoke align", "taf-medaka-smoke consensus", "taf-medaka-smoke resource-contract"]

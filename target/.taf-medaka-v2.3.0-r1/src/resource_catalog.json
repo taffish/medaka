@@ -1,0 +1,1634 @@
+{
+  "majority_vote": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:accf6559c4f961b0e4854200da89c3a133208f81603eaf61e1329099466eaa00",
+        "filename": "majority_vote_model_pt.tar.gz",
+        "size": 1201,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/majority_vote_model_pt.tar.gz"
+      }
+    ],
+    "id": "majority_vote",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_fast_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:18ff794be16b1a0abc1d22c1e85ea2999e051d52c4a6451e8cf83a588bc95132",
+        "filename": "r103_fast_g507_model_pt.tar.gz",
+        "size": 1505376,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_fast_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_fast_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_fast_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:ea64a1d288d84670a3fe52b864282f82ddda2763a260129b439680a50c3fd8fd",
+        "filename": "r103_fast_snp_g507_model_pt.tar.gz",
+        "size": 1515017,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_fast_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_fast_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_fast_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:cae5356ab1601675edc61dc27f954de69934cf7365cb6d0d3b3149d45ac8c769",
+        "filename": "r103_fast_variant_g507_model_pt.tar.gz",
+        "size": 1504024,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_fast_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_fast_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_hac_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:fd493514c719258fba727c2437771b6bcbfe114ab1958e7f8c6f239359004576",
+        "filename": "r103_hac_g507_model_pt.tar.gz",
+        "size": 1502138,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_hac_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_hac_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_hac_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:3be23ef1f080b5f2df105eb1c1b96c80b5ef33e960d610ceeed998ac6da74c50",
+        "filename": "r103_hac_snp_g507_model_pt.tar.gz",
+        "size": 1514853,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_hac_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_hac_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_hac_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7e44d71f3c28ab11cd55cb45c885590e2a81e1d344594752679025ddd68485a7",
+        "filename": "r103_hac_variant_g507_model_pt.tar.gz",
+        "size": 1504343,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_hac_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_hac_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_sup_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:f73cce05e2c83b3677d21e98f20e37118213b76bbea8e71a61552cf01850fefd",
+        "filename": "r103_sup_g507_model_pt.tar.gz",
+        "size": 1505434,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_sup_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_sup_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_sup_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:92958e4616fa0dd0d1a11c312113b572e07871feac2b407e18102978abfd2267",
+        "filename": "r103_sup_snp_g507_model_pt.tar.gz",
+        "size": 1514517,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_sup_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_sup_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r103_sup_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:ae550c103340c3e7699e38300bebf1e127fed446f78728fa033b7f5bc80576c1",
+        "filename": "r103_sup_variant_g507_model_pt.tar.gz",
+        "size": 1504502,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r103_sup_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r103_sup_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_fast_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:149dfdc9727f9ff9f4204621e1de9113f7b49940940381b2166a2ff932f0fa38",
+        "filename": "r1041_e82_260bps_fast_g632_model_pt.tar.gz",
+        "size": 1504372,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_fast_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_fast_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_fast_variant_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:f8c49b7384a8649fb60986ae6f49f9923804e145e09128a7d7cafdf2b83c1d57",
+        "filename": "r1041_e82_260bps_fast_variant_g632_model_pt.tar.gz",
+        "size": 1503868,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_fast_variant_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_fast_variant_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_hac_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:b7f2a707890e4575df9f5779e9dbb7bd9229b843d6bc7e456f98f852dde2ff5b",
+        "filename": "r1041_e82_260bps_hac_g632_model_pt.tar.gz",
+        "size": 1504614,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_hac_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_hac_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_hac_v4.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:5f879c271d87d18ae482281dcb2ab7658e1f97dc0148ddec3b3da8ea0ade4e2a",
+        "filename": "r1041_e82_260bps_hac_v4.0.0_model_pt.tar.gz",
+        "size": 1504740,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_hac_v4.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_hac_v4.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_hac_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:0d14d9e7677f94dd333e2dcf83712d3bb7d5f059cca72e994bc3f62c3c60589e",
+        "filename": "r1041_e82_260bps_hac_v4.1.0_model_pt.tar.gz",
+        "size": 1502277,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_hac_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_hac_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_hac_variant_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:9505d0034f30dc7b819c5cc9569f4a23353b78258acd9f6e9a918698dfdee37c",
+        "filename": "r1041_e82_260bps_hac_variant_g632_model_pt.tar.gz",
+        "size": 1505357,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_hac_variant_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_hac_variant_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_hac_variant_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:719a29ac5422377f51c5305030caa4d3893927c6c8c231c802e57f34e7f7eda9",
+        "filename": "r1041_e82_260bps_hac_variant_v4.1.0_model_pt.tar.gz",
+        "size": 1504413,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_hac_variant_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_hac_variant_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_joint_apk_ulk_v5.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:404a7c6998f2b4826fbbdc8f3c4606a315339c9ab015687d346c656566085fd6",
+        "filename": "r1041_e82_260bps_joint_apk_ulk_v5.0.0_model_pt.tar.gz",
+        "size": 1531491,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_joint_apk_ulk_v5.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_joint_apk_ulk_v5.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_sup_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:feae43649b039c29edaaa4a51cbf5d76cf00e525f0ec755d0e148b89db168dd9",
+        "filename": "r1041_e82_260bps_sup_g632_model_pt.tar.gz",
+        "size": 1505084,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_sup_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_sup_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_sup_v4.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:0d6c5719a8223cf299258b12851d81e0e6f72146549def7b58736d65e8ff2630",
+        "filename": "r1041_e82_260bps_sup_v4.0.0_model_pt.tar.gz",
+        "size": 1502156,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_sup_v4.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_sup_v4.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_sup_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:483297f4f5ea627d61018ed54452ca09629799a2d4e599dce02dadd0ebf74e36",
+        "filename": "r1041_e82_260bps_sup_v4.1.0_model_pt.tar.gz",
+        "size": 1503369,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_sup_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_sup_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_sup_variant_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:19cd0b57e357f05fcbffd758196ea604ba069df2d8dcf5ee372355155d48a4a1",
+        "filename": "r1041_e82_260bps_sup_variant_g632_model_pt.tar.gz",
+        "size": 1505488,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_sup_variant_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_sup_variant_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_260bps_sup_variant_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:367ed937131c0b6a5716200612904cbc8c6d8d7eefb0adab3efb5843080a3294",
+        "filename": "r1041_e82_260bps_sup_variant_v4.1.0_model_pt.tar.gz",
+        "size": 1504208,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_260bps_sup_variant_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_260bps_sup_variant_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_bacterial_methylation": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:5f1f1186b0b734aae9c4c72aadc705a921128ccce4b919ea9134074a8d144278",
+        "filename": "r1041_e82_400bps_bacterial_methylation_model_pt.tar.gz",
+        "size": 1502435,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_bacterial_methylation_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_bacterial_methylation",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_bacterial_methylation_v2": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:609a9a342fe4d47d41b57b5b2abd46157c0529899b482c62c11abb6335216356",
+        "filename": "r1041_e82_400bps_bacterial_methylation_v2_model_pt.tar.gz",
+        "size": 5935299,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_bacterial_methylation_v2_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_bacterial_methylation_v2",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_fast_g615": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:4b33f2843d755a4f74bb6b6604eea4a50a72a5c2bffb0fe2947108f8a88b5a96",
+        "filename": "r1041_e82_400bps_fast_g615_model_pt.tar.gz",
+        "size": 1505206,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_fast_g615_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_fast_g615",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_fast_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:c902579f4f99c09b258711e1e94e72aff0003d371ac1d65722463100f24b2016",
+        "filename": "r1041_e82_400bps_fast_g632_model_pt.tar.gz",
+        "size": 1505191,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_fast_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_fast_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_fast_variant_g615": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:243c120969052f8697419b7a28533d51e1d60c94a7515d6f7092d23e370581c6",
+        "filename": "r1041_e82_400bps_fast_variant_g615_model_pt.tar.gz",
+        "size": 1504092,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_fast_variant_g615_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_fast_variant_g615",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_fast_variant_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:ced316327482d84a675fe3bd865194f2d4aa1f2927d8a015db344a4346b4c2ad",
+        "filename": "r1041_e82_400bps_fast_variant_g632_model_pt.tar.gz",
+        "size": 1504459,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_fast_variant_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_fast_variant_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_g615": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7ce3cdc3dd9cd26d86ccd2568ef90c17edccd70adeec77aabbff6370c05dbdf6",
+        "filename": "r1041_e82_400bps_hac_g615_model_pt.tar.gz",
+        "size": 1504217,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_g615_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_g615",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:36b65e9a5890e7cf28ec2fd5ef555ee90fb7443aa8db868e37a8b1dae6081c44",
+        "filename": "r1041_e82_400bps_hac_g632_model_pt.tar.gz",
+        "size": 1502502,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v4.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:acf8833abd9c4e591c2ca20ef0ff117eb43fbc89e483d32523e010dee9e78d33",
+        "filename": "r1041_e82_400bps_hac_v4.0.0_model_pt.tar.gz",
+        "size": 1505112,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v4.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v4.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:889d87663c999b1890901a66a182c935e03d99d376c8e6b8053a4b9c5ddd6174",
+        "filename": "r1041_e82_400bps_hac_v4.1.0_model_pt.tar.gz",
+        "size": 1504386,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v4.2.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:fff47bad6d918aeb022ce147cf82a9ec68ab0ba0d461ce72d3e3c278a7439224",
+        "filename": "r1041_e82_400bps_hac_v4.2.0_model_pt.tar.gz",
+        "size": 1503890,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v4.2.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v4.2.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v4.3.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:b4c9d946f6a845421a6581c33ee49558556ac3979019bb68e33706f3bd3fadd7",
+        "filename": "r1041_e82_400bps_hac_v4.3.0_model_pt.tar.gz",
+        "size": 1505394,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v4.3.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v4.3.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v5.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:8ca91baf9861f6a6270fefd3c7dc31efa9a55fa9e25c5e7e31a10e1bee8ded6f",
+        "filename": "r1041_e82_400bps_hac_v5.0.0_model_pt.tar.gz",
+        "size": 1504290,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v5.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v5.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v5.0.0_rl_lstm384_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:791d17e837b27e430a47317fe27d1f5c8bb29e2cb5c0488c778ca73417d7a249",
+        "filename": "r1041_e82_400bps_hac_v5.0.0_rl_lstm384_dwells_model_pt.tar.gz",
+        "size": 17987703,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v5.0.0_rl_lstm384_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v5.0.0_rl_lstm384_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v5.0.0_rl_lstm384_no_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7b2dbaf83926ae905ee42d5272e0744c5a05cac2aafcb1c00bfdc3d332e6a419",
+        "filename": "r1041_e82_400bps_hac_v5.0.0_rl_lstm384_no_dwells_model_pt.tar.gz",
+        "size": 17989449,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v5.0.0_rl_lstm384_no_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v5.0.0_rl_lstm384_no_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v5.2.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:27103066aae241f9172e6d473caf8fe4489d354e2d2948e79d18e7336a728ca3",
+        "filename": "r1041_e82_400bps_hac_v5.2.0_model_pt.tar.gz",
+        "size": 1507284,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v5.2.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v5.2.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v5.2.0_rl_lstm384_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:da1ffde22d8d0f9088544eb7d2b7ff03b64abcc21921bd390d10984d9c0a7858",
+        "filename": "r1041_e82_400bps_hac_v5.2.0_rl_lstm384_dwells_model_pt.tar.gz",
+        "size": 17989150,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v5.2.0_rl_lstm384_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v5.2.0_rl_lstm384_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v5.2.0_rl_lstm384_no_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:f6feb7e43d6176834768ea355a5d01353a2c26cdc28226d969cd6e90afada0c9",
+        "filename": "r1041_e82_400bps_hac_v5.2.0_rl_lstm384_no_dwells_model_pt.tar.gz",
+        "size": 17988639,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v5.2.0_rl_lstm384_no_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v5.2.0_rl_lstm384_no_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v6.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:27f545cfe5b6460716b8af1452c21bf6f2b4f58d81b6191fcb12d06e2a259f27",
+        "filename": "r1041_e82_400bps_hac_v6.0.0_model_pt.tar.gz",
+        "size": 5937546,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v6.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v6.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v6.0.0_rl_lstm384_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:85c8bda8acf97bc6ba257dc9f702c0fec7af6f914c2b9ad540bf7f4c74b28541",
+        "filename": "r1041_e82_400bps_hac_v6.0.0_rl_lstm384_dwells_model_pt.tar.gz",
+        "size": 17991195,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v6.0.0_rl_lstm384_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v6.0.0_rl_lstm384_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v6.0.0_rl_lstm384_no_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:f9997dddacdbe4ba9e1c88ae671e2448cdc56aa3ba06fb4d804c05283d108623",
+        "filename": "r1041_e82_400bps_hac_v6.0.0_rl_lstm384_no_dwells_model_pt.tar.gz",
+        "size": 17987809,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v6.0.0_rl_lstm384_no_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v6.0.0_rl_lstm384_no_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v6.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:c16d584de2b79045476c1d9e4745ef7c63146e64bf7b0aa789a611c91f10a371",
+        "filename": "r1041_e82_400bps_hac_v6.1.0_model_pt.tar.gz",
+        "size": 5932476,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v6.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v6.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v6.1.0_rl_lstm384_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:04359e411c2e92f9a293d7243359188bf40e1942e65958cb5698456e7598797a",
+        "filename": "r1041_e82_400bps_hac_v6.1.0_rl_lstm384_dwells_model_pt.tar.gz",
+        "size": 17993988,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v6.1.0_rl_lstm384_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v6.1.0_rl_lstm384_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_v6.1.0_rl_lstm384_no_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:03cbc67bc8dc89c395f9b57ed916d4f414c95a3e3f2b4874f61390c84194cabd",
+        "filename": "r1041_e82_400bps_hac_v6.1.0_rl_lstm384_no_dwells_model_pt.tar.gz",
+        "size": 17992233,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_v6.1.0_rl_lstm384_no_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_v6.1.0_rl_lstm384_no_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_variant_g615": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:cfe4e9a336df59ea5ee1d1c675fe958ebf823e4b0bfa2f69c5da45f94a2d9ad0",
+        "filename": "r1041_e82_400bps_hac_variant_g615_model_pt.tar.gz",
+        "size": 1503782,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_variant_g615_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_variant_g615",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_variant_g632": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:a827742852557fb8cddd8b03cd175ac09c1517bea8f91f00f8e39a425ab08558",
+        "filename": "r1041_e82_400bps_hac_variant_g632_model_pt.tar.gz",
+        "size": 1504199,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_variant_g632_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_variant_g632",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_variant_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:dd4a82d7ecfea2f06b94df0ca39a9d30580237fd42d2c2bfb66e846fb5a8b55b",
+        "filename": "r1041_e82_400bps_hac_variant_v4.1.0_model_pt.tar.gz",
+        "size": 1503816,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_variant_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_variant_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_variant_v4.2.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:f6fd15eb62466d34b01afd88755a63f12e269a6cd3ac7021e3458b8b549eb7d2",
+        "filename": "r1041_e82_400bps_hac_variant_v4.2.0_model_pt.tar.gz",
+        "size": 1504232,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_variant_v4.2.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_variant_v4.2.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_variant_v4.3.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:d80282b7364b9d25a78cba4289ef717f6225c65c6ae2c6342a9f550a679ecb6f",
+        "filename": "r1041_e82_400bps_hac_variant_v4.3.0_model_pt.tar.gz",
+        "size": 1504263,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_variant_v4.3.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_variant_v4.3.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_hac_variant_v5.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:8f930d531c056a94be187c65b8b52b717b876f73c37920d11b57684d63708cb2",
+        "filename": "r1041_e82_400bps_hac_variant_v5.0.0_model_pt.tar.gz",
+        "size": 1504127,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_hac_variant_v5.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_hac_variant_v5.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_g615": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:2f11c058706f8d1c0f0795a96a7c0094ca25060deba8bd4d8b38b2a9f7bb8d9a",
+        "filename": "r1041_e82_400bps_sup_g615_model_pt.tar.gz",
+        "size": 1502297,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_g615_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_g615",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v4.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7df3b429563470a54e401411ade41428857454c99c0a393dec0b36fa788944ca",
+        "filename": "r1041_e82_400bps_sup_v4.0.0_model_pt.tar.gz",
+        "size": 1504632,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v4.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v4.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:3b812570a9e02d2de5cca5fa17a65d1698aa0be693d3fe27017dccf732d8c085",
+        "filename": "r1041_e82_400bps_sup_v4.1.0_model_pt.tar.gz",
+        "size": 1502543,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v4.2.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7bc135954d98abbc8e26d75c5a1afe0a1e0e2a332bc496b360aade256f54221c",
+        "filename": "r1041_e82_400bps_sup_v4.2.0_model_pt.tar.gz",
+        "size": 1502313,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v4.2.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v4.2.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v4.3.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7006f79fc0f49462215860030a9c34cb148619cabb70397277ff481ecf568963",
+        "filename": "r1041_e82_400bps_sup_v4.3.0_model_pt.tar.gz",
+        "size": 1503329,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v4.3.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v4.3.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v5.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:4e5769848bed7b4e490c111fd8ddf4dad674500db72771a7ec15d4df727afc85",
+        "filename": "r1041_e82_400bps_sup_v5.0.0_model_pt.tar.gz",
+        "size": 1501952,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v5.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v5.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v5.0.0_rl_lstm384_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:839bfc01173b0de2a8c09bbe82489603d2563102f49a4f4bcccce22b243990b3",
+        "filename": "r1041_e82_400bps_sup_v5.0.0_rl_lstm384_dwells_model_pt.tar.gz",
+        "size": 17989319,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v5.0.0_rl_lstm384_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v5.0.0_rl_lstm384_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v5.0.0_rl_lstm384_no_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:b8fc74b136eb42cd53cdc1b950f21dde37cc8a63a0ab15444972c5d504e9b22d",
+        "filename": "r1041_e82_400bps_sup_v5.0.0_rl_lstm384_no_dwells_model_pt.tar.gz",
+        "size": 17990628,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v5.0.0_rl_lstm384_no_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v5.0.0_rl_lstm384_no_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v5.2.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:143ba9c04f4026c6d49680af807b466c33a11208e367b8e9bc5b83e87c429e2d",
+        "filename": "r1041_e82_400bps_sup_v5.2.0_model_pt.tar.gz",
+        "size": 1508965,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v5.2.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v5.2.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v5.2.0_rl_lstm384_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:0f552e1f6d96be57aef8815c98cafc55c1a3662f6e5e6f259d561e788cac27d2",
+        "filename": "r1041_e82_400bps_sup_v5.2.0_rl_lstm384_dwells_model_pt.tar.gz",
+        "size": 17990169,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v5.2.0_rl_lstm384_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v5.2.0_rl_lstm384_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_v5.2.0_rl_lstm384_no_dwells": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:ced6c2c87b700baf550fb8d7f7e34b55ff37121d42b394372cbf03baa08a6061",
+        "filename": "r1041_e82_400bps_sup_v5.2.0_rl_lstm384_no_dwells_model_pt.tar.gz",
+        "size": 17989926,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_v5.2.0_rl_lstm384_no_dwells_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_v5.2.0_rl_lstm384_no_dwells",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_variant_g615": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:89f320192f36ab03ebddf8e3df226c560e6368b25cb89e115d65547dd002b300",
+        "filename": "r1041_e82_400bps_sup_variant_g615_model_pt.tar.gz",
+        "size": 1505619,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_variant_g615_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_variant_g615",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_variant_v4.1.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:88ce7c1eada58d6cbc1c2786d8a27b781a4c0d688ffce79b4a9cf19a5c7f2940",
+        "filename": "r1041_e82_400bps_sup_variant_v4.1.0_model_pt.tar.gz",
+        "size": 1504097,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_variant_v4.1.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_variant_v4.1.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_variant_v4.2.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:8bc876741715787e7c6878eb156ea08673a2c0dff358d990aadf609e158fe5cf",
+        "filename": "r1041_e82_400bps_sup_variant_v4.2.0_model_pt.tar.gz",
+        "size": 1504648,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_variant_v4.2.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_variant_v4.2.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_variant_v4.3.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7b97c287dec4ec69ca2737548eb257e6bc8f956268764a0dd05aeb4d65c59961",
+        "filename": "r1041_e82_400bps_sup_variant_v4.3.0_model_pt.tar.gz",
+        "size": 1504402,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_variant_v4.3.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_variant_v4.3.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r1041_e82_400bps_sup_variant_v5.0.0": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:4ab58f9f800725528c8557c401bef3e54f0dbb8e361ac6c2023dccb46707c261",
+        "filename": "r1041_e82_400bps_sup_variant_v5.0.0_model_pt.tar.gz",
+        "size": 1504408,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r1041_e82_400bps_sup_variant_v5.0.0_model_pt.tar.gz"
+      }
+    ],
+    "id": "r1041_e82_400bps_sup_variant_v5.0.0",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r104_e81_fast_g5015": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:9e8ca0b7fd2d091a3944dff3db38e3ce908828577591558df4b620165a22dec2",
+        "filename": "r104_e81_fast_g5015_model_pt.tar.gz",
+        "size": 1505026,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r104_e81_fast_g5015_model_pt.tar.gz"
+      }
+    ],
+    "id": "r104_e81_fast_g5015",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r104_e81_fast_variant_g5015": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:294908e4e6fb79f81f0b031d8793c61c648e771a3d2cbf365a5f581591429e2f",
+        "filename": "r104_e81_fast_variant_g5015_model_pt.tar.gz",
+        "size": 1504034,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r104_e81_fast_variant_g5015_model_pt.tar.gz"
+      }
+    ],
+    "id": "r104_e81_fast_variant_g5015",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r104_e81_hac_g5015": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:f29e88fcefbd67bd91566182af2d9bada831497451c66e90110b9332e94307ee",
+        "filename": "r104_e81_hac_g5015_model_pt.tar.gz",
+        "size": 1501879,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r104_e81_hac_g5015_model_pt.tar.gz"
+      }
+    ],
+    "id": "r104_e81_hac_g5015",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r104_e81_hac_variant_g5015": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:911d155d317f495bb56268e2bb21864513ebcddefb23fc50494932e11a3f47db",
+        "filename": "r104_e81_hac_variant_g5015_model_pt.tar.gz",
+        "size": 1505404,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r104_e81_hac_variant_g5015_model_pt.tar.gz"
+      }
+    ],
+    "id": "r104_e81_hac_variant_g5015",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r104_e81_sup_g5015": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:6f05f870ef3c605f252ff298c77a7032aff2adcfecfa17cc6ee360a718fc0708",
+        "filename": "r104_e81_sup_g5015_model_pt.tar.gz",
+        "size": 1501998,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r104_e81_sup_g5015_model_pt.tar.gz"
+      }
+    ],
+    "id": "r104_e81_sup_g5015",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r104_e81_sup_g610": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7944626b1b3853162a7226981c2c4278b20fc4406b4c9cce4248eb746d044770",
+        "filename": "r104_e81_sup_g610_model_pt.tar.gz",
+        "size": 1503741,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r104_e81_sup_g610_model_pt.tar.gz"
+      }
+    ],
+    "id": "r104_e81_sup_g610",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r104_e81_sup_variant_g610": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:2c33da4af1c961fe256c19149dfb29c50c9241c93a223262f4fac35243987100",
+        "filename": "r104_e81_sup_variant_g610_model_pt.tar.gz",
+        "size": 1502198,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r104_e81_sup_variant_g610_model_pt.tar.gz"
+      }
+    ],
+    "id": "r104_e81_sup_variant_g610",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_e81_fast_g514": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:bf9213155f95920028ad8ce9ce9aaee03cb1a9f973470050819b87f0e70000a7",
+        "filename": "r941_e81_fast_g514_model_pt.tar.gz",
+        "size": 1505548,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_e81_fast_g514_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_e81_fast_g514",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_e81_fast_variant_g514": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:54453b91480c1e7d69e07e9f628c952fa06f80c13a0298eca0a32a85de6fe33a",
+        "filename": "r941_e81_fast_variant_g514_model_pt.tar.gz",
+        "size": 1504415,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_e81_fast_variant_g514_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_e81_fast_variant_g514",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_e81_hac_g514": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:e1d443900f4c968d8f5e4a7441d4134544801afc1e7baf80aadfb0ce79305cf1",
+        "filename": "r941_e81_hac_g514_model_pt.tar.gz",
+        "size": 1504967,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_e81_hac_g514_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_e81_hac_g514",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_e81_hac_variant_g514": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:a768358b3db639f2ab5950d1ddf9e0422ce35ce1d99c3f586242fda0ed2d0c83",
+        "filename": "r941_e81_hac_variant_g514_model_pt.tar.gz",
+        "size": 1505230,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_e81_hac_variant_g514_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_e81_hac_variant_g514",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_e81_sup_g514": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:cff71650f9ac364c8ae293e630c2d019f02ff3ef0f61057c8577a19b4d887850",
+        "filename": "r941_e81_sup_g514_model_pt.tar.gz",
+        "size": 1504563,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_e81_sup_g514_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_e81_sup_g514",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_e81_sup_variant_g514": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:9d3a63271f69ad2bec4e3cfc84fb63df67436bbe7bfadb9cb1fa473c080852c3",
+        "filename": "r941_e81_sup_variant_g514_model_pt.tar.gz",
+        "size": 1504828,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_e81_sup_variant_g514_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_e81_sup_variant_g514",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_fast_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:ed67b9313009f43cc64f9de9182fd835752414810352bed661d99ef85d713f9a",
+        "filename": "r941_min_fast_g507_model_pt.tar.gz",
+        "size": 1505525,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_fast_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_fast_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_fast_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:4304d05f60ff7ecade2493abe949a6f2254692ad4a3186f8f0667ef5dc137c08",
+        "filename": "r941_min_fast_snp_g507_model_pt.tar.gz",
+        "size": 1515273,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_fast_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_fast_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_fast_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:4d0f806a854fa49431bb7634dcd5014f3a79975d30afa6becb495764b813dbf1",
+        "filename": "r941_min_fast_variant_g507_model_pt.tar.gz",
+        "size": 1504328,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_fast_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_fast_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_hac_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:6e87607808bfe7884fc701ded596931afeeb8a59e69bdcb268ef07ac7680ac26",
+        "filename": "r941_min_hac_g507_model_pt.tar.gz",
+        "size": 1502971,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_hac_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_hac_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_hac_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:6dcded88735bb97d96c0f5df53be2b5162aa75cccb5890c316d208ddd1031ea0",
+        "filename": "r941_min_hac_snp_g507_model_pt.tar.gz",
+        "size": 1514984,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_hac_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_hac_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_hac_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:69c1c19594b6a85392297db5bc126ed3ebcb31bc5b1c722415186506c6304be4",
+        "filename": "r941_min_hac_variant_g507_model_pt.tar.gz",
+        "size": 1503888,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_hac_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_hac_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_sup_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:6c4415c4c589c75bf48703f4ad351012e87e3b5c499953623d412776620a02d4",
+        "filename": "r941_min_sup_g507_model_pt.tar.gz",
+        "size": 1502018,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_sup_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_sup_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_sup_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:ecf7c4bd544b7a15d15bfbb6c334d71d01def2660ebdcd35530d063e19106a17",
+        "filename": "r941_min_sup_snp_g507_model_pt.tar.gz",
+        "size": 1514828,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_sup_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_sup_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_min_sup_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:094e995c263d7a93e974c222e77e110de630b1b737a512f1e121d666bd13001a",
+        "filename": "r941_min_sup_variant_g507_model_pt.tar.gz",
+        "size": 1504359,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_min_sup_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_min_sup_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_fast_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:3820e593116be76489473b5991087eb7ac1cca2c368af993e983458816b472f8",
+        "filename": "r941_prom_fast_g507_model_pt.tar.gz",
+        "size": 1503550,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_fast_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_fast_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_fast_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:7ab7456ca3e3d7d1bfb8eac9a9ebae6b86f8a71f4001b0f3b24c67c24d216a6c",
+        "filename": "r941_prom_fast_snp_g507_model_pt.tar.gz",
+        "size": 1513296,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_fast_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_fast_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_fast_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:59393ae4404650819ce8bdf7104f8e7c6a7413fa287f2a3d55e5e9212f033202",
+        "filename": "r941_prom_fast_variant_g507_model_pt.tar.gz",
+        "size": 1503888,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_fast_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_fast_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_hac_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:b9e99a823f041cb1c0d5fc600da2de7b31e2de0603d1bc789005a11a6e59c3c5",
+        "filename": "r941_prom_hac_g507_model_pt.tar.gz",
+        "size": 1503466,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_hac_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_hac_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_hac_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:a0d033eee603c64e99de7605c826d5e2b892319076eeb167d7aa67f78cbc24c5",
+        "filename": "r941_prom_hac_snp_g507_model_pt.tar.gz",
+        "size": 1514333,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_hac_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_hac_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_hac_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:3fb9f63424b8550bb6a9f0b22b93c166910c3370bcbfdcfdceb78781cb6dce56",
+        "filename": "r941_prom_hac_variant_g507_model_pt.tar.gz",
+        "size": 1504443,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_hac_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_hac_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_sup_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:03e93d967e100e0f172b1263f1f72e199cfe82b93377c79c02db8c273c562cde",
+        "filename": "r941_prom_sup_g507_model_pt.tar.gz",
+        "size": 1503109,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_sup_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_sup_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_sup_snp_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:04a2459a972b228c639bc598a8bce32f9790b8a9072a6a74f94935a2c308ebe6",
+        "filename": "r941_prom_sup_snp_g507_model_pt.tar.gz",
+        "size": 1512456,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_sup_snp_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_sup_snp_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_prom_sup_variant_g507": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:8a4f7013650900cd892864eed6150b7e724eccde3fa7ed5e3ee625a051155b2b",
+        "filename": "r941_prom_sup_variant_g507_model_pt.tar.gz",
+        "size": 1504406,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_prom_sup_variant_g507_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_prom_sup_variant_g507",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_sup_plant_g610": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:9bfaf8391ffdebff17473b0d06b27719364aa355fe4bc8a8ffd019397e98e9d7",
+        "filename": "r941_sup_plant_g610_model_pt.tar.gz",
+        "size": 1505121,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_sup_plant_g610_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_sup_plant_g610",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  },
+  "r941_sup_plant_variant_g610": {
+    "attribution": "Oxford Nanopore Technologies PLC; official Medaka model",
+    "files": [
+      {
+        "checksum": "sha256:ce09761cadf86ecf773deba5f75aece2e2ca5d5162c55dcb4e64100d2dad63ce",
+        "filename": "r941_sup_plant_variant_g610_model_pt.tar.gz",
+        "size": 1503494,
+        "url": "https://media.githubusercontent.com/media/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/data/r941_sup_plant_variant_g610_model_pt.tar.gz"
+      }
+    ],
+    "id": "r941_sup_plant_variant_g610",
+    "license": "Oxford Nanopore Technologies PLC. Public License Version 2.0; Research Purposes and Nanopore Data only",
+    "license_url": "https://raw.githubusercontent.com/nanoporetech/medaka/31e396157d6eceb0289879ca499bdb6235eefa75/LICENSE",
+    "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75",
+    "version": "medaka-2.3.0-31e396157d6e"
+  }
+}

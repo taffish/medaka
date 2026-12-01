@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75/medaka/test/data/workflow",
+  "scope": "first 16 complete official ONT FASTQ records; reference unchanged; packaging verification only",
+  "original_reads_sha256": "788132ac6391dcfabb04511fe5e7e4f5767fc10b2d42c832b728f9644c42db94",
+  "files": {
+    "reads.fastq.gz": "1e17335a3bf8273027687b300a256f485b1168e054d5b56ea0a45f4e65f0d4f6",
+    "reference.fasta": "cece0aef832ed30b4b8f7c16ccca79a3b8f3b45dcba120dd94038e298341a9fb"
+  }
+}

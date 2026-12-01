@@ -1,0 +1,23 @@
+TAFFISH Medaka 2.3.0-r1 distribution notes
+
+Medaka and the official model weights: Oxford Nanopore Technologies PLC.
+Public License Version 2.0. See LICENSE in this directory. Research Purposes
+and Nanopore Data restrictions apply; the wrapper license does not replace them.
+Fixed upstream source:
+https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75
+Source archive SHA256:
+895149d8891fb984549475e701eb23436a6f25ea734d378c7690270e481aebdb
+Only resource lookup is adapted in medaka/models.py; see
+resource-resolution.patch. No model loading or scientific algorithm is changed.
+
+BCFtools 1.16 is distributed under its MIT option, with optional GSL and plugins
+disabled. BCFtools and bundled HTSlib notices are retained in ../bcftools/.
+progressbar33 2.4 permits LGPL or BSD; this distribution uses its BSD option
+and retains its complete dual-license notice in Python package metadata.
+
+TAFFISH wrapper/resource integration: Apache-2.0, see TAFFISH-LICENSE.
+Python distributions retain their licenses and notices in site-packages and
+*.dist-info. Debian package notices remain under /usr/share/doc.
+locks/, requirements.freeze.txt and debian-packages.txt identify installed
+artifacts. This note neither relicenses third-party software nor grants rights
+beyond the respective licenses.

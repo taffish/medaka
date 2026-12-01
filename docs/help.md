@@ -1,96 +1,63 @@
-taf-medaka 2.2.2-r1
+taf-medaka 2.3.0-r1
 
-Purpose:
-  Medaka 2.2.2 runtime for Oxford Nanopore consensus polishing and haploid
-  variant calling. This TAFFISH image is CPU-oriented and includes the
-  pyabpoa runtime plus required minimap2, samtools, bgzip, tabix, and bcftools
-  helper binaries.
+CPU consensus polishing and haploid variant calling for ONT research data.
+Input: nanopore FASTA/FASTQ and a draft/reference FASTA.
+Output: consensus FASTA or VCF, plus intermediates, in the chosen output folder.
 
 Usage:
   taf-medaka --help
-  taf-medaka --version
   taf-medaka -- --help
   taf-medaka -- --version
+  taf-medaka medaka_consensus -h
+  taf-medaka medaka_version_report
+
+Common commands:
+  taf-medaka medaka_consensus -i reads.fastq -d draft.fasta -o polished -t 4 -m r1041_e82_400bps_sup_v5.2.0
+  taf-medaka medaka_variant -i reads.fastq -r reference.fasta -o variants -t 4 -m r1041_e82_400bps_sup_variant_v5.0.0
   taf-medaka medaka tools list_models
-  taf-medaka medaka_consensus -i reads.fastq -d draft.fasta -o medaka-out -t 4
-  taf-medaka medaka_variant -i reads.fastq -r reference.fasta -o medaka-var -t 4
 
-Default upstream command:
-  medaka
-
-Command mode:
-  This app keeps TAFFISH command mode enabled. Non-option-leading arguments run
-  commands inside the same container.
-
-  Examples:
-    taf-medaka medaka tools list_models
-    taf-medaka medaka_version_report
-    taf-medaka medaka_consensus -h
-    taf-medaka mini_align -h
-    taf-medaka python -c '"import medaka; print(medaka.__version__)"'
-
-  medaka has its own subcommands. Write taf-medaka medaka tools list_models,
-  not taf-medaka tools list_models, because command mode would otherwise try to
-  run a container executable named tools.
-
-Common workflows:
-  Consensus polishing:
-    taf-medaka medaka_consensus \
-      -i reads.fastq \
-      -d draft.fasta \
-      -o medaka-consensus \
-      -t 8 \
-      -m r1041_e82_400bps_sup_v5.2.0
-
-  Haploid variant calling:
-    taf-medaka medaka_variant \
-      -i reads.fastq \
-      -r reference.fasta \
-      -o medaka-variant \
-      -t 8
-
-  List bundled models:
-    taf-medaka medaka tools list_models
-
-  Show packaged binary versions:
-    taf-medaka medaka_version_report
-
-Inputs:
-  Consensus polishing expects nanopore basecalls in FASTA/FASTQ and a draft
-  assembly FASTA. Variant calling expects nanopore reads and a reference FASTA.
-  Automatic model selection works best when reads retain basecaller model tags.
-
-Outputs:
-  medaka_consensus writes consensus FASTA/FASTQ files under the output
-  directory, typically consensus.fasta. medaka_variant writes VCF outputs under
-  its output directory. Existing output directories may be reused unless -f is
-  supplied; see upstream help for exact overwrite behavior.
-
-Packaged commands:
-  medaka, medaka_consensus, medaka_consensus_joint, medaka_variant,
-  medaka_counts, medaka_data_path, medaka_version_report, mini_align, python,
-  samtools, minimap2, bcftools, bgzip, tabix.
+  Use a new output directory; upstream -f overwrites prior outputs.
+  Use the model matching your basecaller. Automatic choice needs read metadata.
+  Use paths without spaces or shell metacharacters for upstream shell workflows.
+  Command mode needs "medaka tools ...", not just "tools ...".
 
 Models:
-  Medaka model tarballs bundled in the official PyPI wheel are included inside
-  the Python package. Use medaka tools list_models to inspect the available
-  model names. r1 does not download models at runtime.
+  Four models are bundled: hac v6.1.0 / sup v5.2.0 consensus and
+  hac / sup variant v5.0.0. list_models also lists NOT-installed model names.
+  Missing extra models fail; analysis never silently downloads them.
 
-Platform and acceleration:
-  Native linux/amd64 and linux/arm64 builds are intended. r1 installs CPU
-  PyTorch. It does not configure CUDA, cuDNN, NVIDIA runtime flags, or GPU
-  passthrough. GPU packaging can be added later if needed.
+  Inspect an exact download plan (no writes or network):
+    taf-medaka medaka-models --model r1041_e82_400bps_bacterial_methylation_v2 --dry-run
 
-Boundaries:
-  r1 is an offline runtime for medaka's packaged CLI workflows. It does not
-  bundle Flye, Dorado, Clair3, EPI2ME, CUDA libraries, cuDNN, notebook servers,
-  or external reference datasets. Long read-level models and large human-genome
-  polishing jobs may be computationally expensive on CPU; use explicit model
-  names and batch sizes appropriate to your data.
+  Prepare a persistent personal library:
+    mkdir -p "$HOME/.local/share/taffish/models/medaka"
+    export TAFFISH_MEDAKA_MODEL_INSTALL_ROOT="$HOME/.local/share/taffish/models/medaka"
+    TAFFISH_MEDAKA_MODEL_AUTO_MOUNT=0 taf-medaka medaka-models --model r1041_e82_400bps_bacterial_methylation_v2 --allow-network
+    unset TAFFISH_MEDAKA_MODEL_INSTALL_ROOT
+    taf-medaka medaka-models --model-root /medaka-models --verify
 
-Upstream:
-  project: medaka
-  source:  https://github.com/nanoporetech/medaka
-  version: v2.2.2
-  package: pypi://medaka==2.2.2
-  license: Oxford Nanopore Technologies PLC. Public License Version 1.0
+  Offline: replace --allow-network with --archive-dir . and supply the original
+  named archive in the working directory. Repeat an install to verify/reuse it.
+  --force resets download cache ONLY; it never replaces installed models.
+  Interrupted downloads can be retried. A stale install.active after a crash
+  requires inspection; do not delete it while an installer may be running.
+
+Resource settings:
+  TAFFISH_MEDAKA_MODEL_PATH selects a prepared root (mounted read-only).
+  Without it, discovery checks personal, /usr/local/share/taffish and
+  /opt/taffish roots; all use models/medaka/medaka-2.3.0-31e396157d6e.
+  Host Python 3 validates the entire library; corrupt siblings also fail.
+  TAFFISH_MEDAKA_MODEL_AUTO_MOUNT=0 disables discovery for setup/manual paths.
+  TAFFISH_MEDAKA_MODEL_INSTALL_ROOT mounts an existing writable parent for setup.
+  Root paths may contain spaces (quote assignments), but not colon or comma.
+  Extra inputs outside the working directory require an explicit backend bind.
+
+Backend:
+  TAFFISH_CONTAINER_BACKEND=docker taf-medaka medaka --version
+  TAFFISH_CONTAINER_BACKEND=podman taf-medaka medaka --version
+  TAFFISH_CONTAINER_BACKEND=apptainer taf-medaka medaka --version
+
+Limits:
+  CPU only; large jobs can need substantial memory/time. Load trusted models.
+  ONT Public License v2 restricts use to Research Purposes and Nanopore Data.
+  See README for full licensing, shared-library setup and recovery details.

@@ -1,0 +1,6 @@
+{
+  "artifact": "taf-medaka-v2.3.0-r1",
+  "schema": "taffish.build/v1",
+  "source_sha256": "8814e9af150982257b3187be5652a4439e81c0f468bc97740f8a95637ce7b570",
+  "wrapper_sha256": "00e0d5b0d0d04992938e96d02b4e0ecb3f4ed4020b665b3e36ff258656c5a1d5"
+}

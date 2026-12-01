@@ -1,19 +1,13 @@
 [package]
 name = "medaka"
 kind = "tool"
-version = "2.2.2"
+version = "2.3.0"
 release = 1
-license = "Oxford Nanopore Technologies PLC. Public License Version 1.0"
+license = "Apache-2.0"
 main = "src/main.taf"
 
 [repository]
 url = "https://github.com/taffish/medaka"
-
-[meta]
-domain = "bio"
-categories = ["long-read", "nanopore", "polishing", "variant-calling", "deep-learning"]
-keywords = ["medaka", "Oxford Nanopore", "ONT", "nanopore", "consensus", "polishing", "variant-calling", "minimap2", "samtools", "PyTorch", "pyabpoa"]
-description = "Medaka 2.2.2 CPU-oriented runtime for Oxford Nanopore consensus polishing and haploid variant calling, with bundled models, pyabpoa, and required alignment/HTS helper binaries."
 
 [command]
 name = "taf-medaka"
@@ -23,9 +17,15 @@ pipe = true
 command_mode = true
 
 [container]
-image = "ghcr.io/taffish/medaka:2.2.2-r1"
+image = "ghcr.io/taffish/medaka:2.3.0-r1"
 dockerfile = "docker/Dockerfile"
 build_platforms = "linux/amd64,linux/arm64"
+
+[meta]
+domain = "bio"
+categories = ["long-read", "nanopore", "polishing", "variant-calling", "deep-learning"]
+keywords = ["medaka", "Oxford Nanopore", "ONT", "consensus", "polishing", "PyTorch", "CPU"]
+description = "Medaka 2.3.0 CPU runtime for ONT research-data polishing and haploid variant calling, with four bundled models and explicit verified shared-model preparation."
 
 [upstream]
 name = "medaka"
@@ -33,10 +33,10 @@ type = "github"
 repo = "nanoporetech/medaka"
 homepage = "https://github.com/nanoporetech/medaka"
 repository = "https://github.com/nanoporetech/medaka"
-release_url = "https://github.com/nanoporetech/medaka/releases/tag/v2.2.2"
-downloads = "https://pypi.org/project/medaka/2.2.2/; https://github.com/nanoporetech/medaka/archive/refs/tags/v2.2.2.tar.gz"
-version = "2.2.2"
-license = "Oxford Nanopore Technologies PLC. Public License Version 1.0"
+release_url = "https://github.com/nanoporetech/medaka/releases/tag/v2.3.0"
+downloads = "https://pypi.org/project/medaka/2.3.0/; https://github.com/nanoporetech/medaka/tree/31e396157d6eceb0289879ca499bdb6235eefa75"
+version = "2.3.0"
+license = "Oxford Nanopore Technologies PLC. Public License Version 2.0"
 citation = "Oxford Nanopore Technologies. medaka: Sequence correction provided by ONT Research."
 watch = "tags"
 strip_prefix = "v"
@@ -44,5 +44,5 @@ strip_prefix = "v"
 [smoke]
 backend = "docker"
 timeout = 600
-exist = ["medaka", "medaka_consensus", "medaka_consensus_joint", "medaka_variant", "medaka_counts", "medaka_data_path", "medaka_version_report", "mini_align", "python", "python3", "samtools", "minimap2", "bcftools", "bgzip", "tabix", "bash", "sh"]
-test = ["test \"$(python -c 'import medaka; print(medaka.__version__)')\" = '2.2.2' && medaka --version 2>&1 | grep -F '2.2.2' >/dev/null && python -c 'import medaka, torch, pysam, mappy, spoa, parasail, pyabpoa; print(medaka.__version__)' | grep -Fx '2.2.2' >/dev/null", "medaka --help 2>&1 | grep -F 'usage: medaka' >/dev/null && medaka tools list_models 2>&1 | grep -F 'Available:' >/dev/null && medaka_consensus -h 2>&1 | grep -F 'Assembly polishing via neural networks' >/dev/null && medaka_variant -h 2>&1 | grep -F 'Haploid variant calling via neural networks' >/dev/null && medaka_consensus_joint -h 2>&1 | grep -F 'Assembly polishing via neural networks' >/dev/null", "medaka_version_report >/tmp/taf-medaka-version-report.txt 2>&1 && rm -f /tmp/taf-medaka-version-report.txt && samtools --version 2>&1 | grep -F 'samtools' >/dev/null && minimap2 --version 2>&1 | grep -E '^[0-9]' >/dev/null && bcftools --version 2>&1 | grep -F 'bcftools' >/dev/null && bgzip --help 2>&1 | grep -F 'Version:' >/dev/null && tabix --help 2>&1 | grep -F 'Version:' >/dev/null", "data=$(medaka_data_path); test -d \"$data\" && find \"$data\" -name '*_model_pt.tar.gz' | grep -F '_model_pt.tar.gz' >/dev/null && medaka tools list_models 2>&1 | grep -F 'Default consensus:' >/dev/null", "tmp=/tmp/taf-medaka-mini-align-$$; rm -rf \"$tmp\"; mkdir -p \"$tmp\"; printf '>draft\\nACGTACGTACGTACGTACGTACGTACGTACGT\\n' > \"$tmp/draft.fa\"; printf '>read1\\nACGTACGTACGTACGTACGTACGTACGTACGT\\n>read2\\nACGTACGTACGTACGTACGTACGTACGTACGT\\n' > \"$tmp/reads.fa\"; mini_align -i \"$tmp/reads.fa\" -r \"$tmp/draft.fa\" -p \"$tmp/calls_to_draft\" -t 1 >/tmp/taf-medaka-mini-align.log 2>&1; test -s \"$tmp/calls_to_draft.bam\"; samtools quickcheck \"$tmp/calls_to_draft.bam\"; test -s \"$tmp/calls_to_draft.bam.bai\"; rm -rf \"$tmp\" /tmp/taf-medaka-mini-align.log"]
+exist = ["medaka", "medaka_consensus", "medaka_consensus_joint", "medaka_variant", "medaka_counts", "medaka_data_path", "medaka_version_report", "mini_align", "python", "python3", "samtools", "minimap2", "bcftools", "bgzip", "tabix", "bash", "sh", "medaka-models", "taf-medaka-smoke"]
+test = ["taf-medaka-smoke identity", "taf-medaka-smoke help", "taf-medaka-smoke models", "taf-medaka-smoke align", "taf-medaka-smoke consensus", "taf-medaka-smoke resource-contract"]

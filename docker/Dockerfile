@@ -1,145 +1,79 @@
-ARG MEDAKA_VERSION=2.2.2
-ARG PYABPOA_VERSION=1.5.6
-ARG TORCH_VERSION=2.9.1+cpu
-ARG DEBIAN_MIRROR=http://deb.debian.org/debian
-ARG DEBIAN_SECURITY_MIRROR=http://deb.debian.org/debian-security
-ARG PIP_INDEX_URL=https://pypi.org/simple
-ARG PYTORCH_CPU_INDEX_URL=https://download.pytorch.org/whl/cpu
-
-FROM python:3.12-slim-bookworm AS builder
-
-ARG MEDAKA_VERSION
-ARG PYABPOA_VERSION
-ARG TORCH_VERSION
-ARG DEBIAN_MIRROR
-ARG DEBIAN_SECURITY_MIRROR
-ARG PIP_INDEX_URL
-ARG PYTORCH_CPU_INDEX_URL
-
-ENV DEBIAN_FRONTEND=noninteractive
-ENV PIP_DISABLE_PIP_VERSION_CHECK=1
-ENV PIP_NO_CACHE_DIR=1
-ENV PIP_DEFAULT_TIMEOUT=180
-ENV PIP_RETRIES=5
-ENV PIP_INDEX_URL=${PIP_INDEX_URL}
-ENV PYTHONNOUSERSITE=1
-ENV OMP_NUM_THREADS=1
-ENV OPENBLAS_NUM_THREADS=1
-ENV SSE2=1
-
-RUN set -eux; \
-    sed -i \
-      -e "s|http://deb.debian.org/debian-security|${DEBIAN_SECURITY_MIRROR}|g" \
-      -e "s|http://deb.debian.org/debian|${DEBIAN_MIRROR}|g" \
-      /etc/apt/sources.list.d/debian.sources; \
-    for attempt in 1 2 3; do \
-      if apt-get -o Acquire::Retries=3 update \
-       && apt-get -o Acquire::Retries=3 install -y --no-install-recommends \
-            bash \
-            build-essential \
-            ca-certificates \
-            zlib1g-dev; then \
-        break; \
-      fi; \
-      if [ "$attempt" = "3" ]; then exit 1; fi; \
-      apt-get clean; \
-      rm -rf /var/lib/apt/lists/*; \
-      sleep 5; \
-    done; \
-    rm -rf /var/lib/apt/lists/*
-
-RUN set -eux; \
+# The base is fixed; Debian repositories remain live upstream services.
+# URL/hash locks guarantee artifact identity, not permanent upstream availability.
+# A later rebuild may receive newer Debian revisions or fail on removed artifacts.
+FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 AS builder
+ARG TARGETARCH
+ENV DEBIAN_FRONTEND=noninteractive PIP_DISABLE_PIP_VERSION_CHECK=1 PIP_NO_CACHE_DIR=1 \
+    PIP_DEFAULT_TIMEOUT=180 PIP_RETRIES=5 PYTHONDONTWRITEBYTECODE=1
+RUN apt-get -o Acquire::Retries=3 update \
+ && apt-get -o Acquire::Retries=3 install -y --no-install-recommends \
+      build-essential curl ca-certificates zlib1g-dev libbz2-dev liblzma-dev libcurl4-openssl-dev libdeflate-dev \
+ && rm -rf /var/lib/apt/lists/*
+COPY docker/*requirements-*.txt /locks/
+RUN set -eu; \
+    case "$TARGETARCH" in amd64) export SSE2=1 ;; arm64) ;; *) exit 2 ;; esac; \
     python -m venv /opt/medaka; \
-    /opt/medaka/bin/python -m pip install --upgrade pip setuptools wheel; \
-    /opt/medaka/bin/python -m pip install --index-url "${PYTORCH_CPU_INDEX_URL}" "torch==${TORCH_VERSION}"; \
-    printf "torch==%s\n" "${TORCH_VERSION}" > /tmp/medaka-constraints.txt; \
-    /opt/medaka/bin/python -m pip install -c /tmp/medaka-constraints.txt "medaka==${MEDAKA_VERSION}"; \
-    /opt/medaka/bin/python -m pip install "pyabpoa==${PYABPOA_VERSION}"; \
-    /opt/medaka/bin/python -m pip check; \
-    mkdir -p /opt/medaka/share/doc/medaka; \
-    /opt/medaka/bin/python -m pip freeze --all > /opt/medaka/share/doc/medaka/requirements.freeze.txt; \
-    printf "%s\n" "${MEDAKA_VERSION}" > /opt/medaka/share/doc/medaka/VERSION; \
-    rm -f /tmp/medaka-constraints.txt
+    /opt/medaka/bin/python -m pip --isolated install --timeout 180 --retries 5 --no-deps --require-hashes \
+      -r "/locks/build-requirements-$TARGETARCH.txt"; \
+    /opt/medaka/bin/python -m pip --isolated install --timeout 180 --retries 5 --no-deps --no-build-isolation --require-hashes \
+      -r "/locks/requirements-$TARGETARCH.txt"; \
+    /opt/medaka/bin/python -m pip check
+# Medaka calls bcftools sort. Preserve 1.16 from its fixed official archive,
+# disabling optional GSL (which changes bcftools from its MIT option to GPL).
+ADD --checksum=sha256:90bf647c9ad79e10a243b8058c873de057fd7012e250d5ae6574839787a2ecd6 \
+    https://github.com/samtools/bcftools/releases/download/1.16/bcftools-1.16.tar.bz2 /tmp/bcftools.tar.bz2
+RUN set -eu; \
+    mkdir /tmp/bcftools; tar -xjf /tmp/bcftools.tar.bz2 -C /tmp/bcftools --strip-components=1; \
+    cd /tmp/bcftools; \
+    ./configure --prefix=/opt/medaka --disable-libgsl --disable-bcftools-plugins; \
+    make -j2; install -m 755 bcftools /opt/medaka/bin/bcftools; \
+    mkdir -p /opt/medaka/share/doc/bcftools; \
+    cp LICENSE /opt/medaka/share/doc/bcftools/LICENSE; \
+    cp htslib-1.16/LICENSE /opt/medaka/share/doc/bcftools/HTSLIB-LICENSE; \
+    printf '%s\n' 'bcftools 1.16; --disable-libgsl --disable-bcftools-plugins' \
+      'Source: https://github.com/samtools/bcftools/releases/download/1.16/bcftools-1.16.tar.bz2' \
+      'SHA256: 90bf647c9ad79e10a243b8058c873de057fd7012e250d5ae6574839787a2ecd6' \
+      > /opt/medaka/share/doc/bcftools/BUILD.txt
 
-FROM python:3.12-slim-bookworm
-
-ARG MEDAKA_VERSION
-ARG DEBIAN_MIRROR
-ARG DEBIAN_SECURITY_MIRROR
-
-ENV DEBIAN_FRONTEND=noninteractive
-ENV PYTHONNOUSERSITE=1
-ENV OMP_NUM_THREADS=1
-ENV OPENBLAS_NUM_THREADS=1
-
-RUN set -eux; \
-    sed -i \
-      -e "s|http://deb.debian.org/debian-security|${DEBIAN_SECURITY_MIRROR}|g" \
-      -e "s|http://deb.debian.org/debian|${DEBIAN_MIRROR}|g" \
-      /etc/apt/sources.list.d/debian.sources; \
-    for attempt in 1 2 3; do \
-      if apt-get -o Acquire::Retries=3 update \
-       && apt-get -o Acquire::Retries=3 install -y --no-install-recommends \
-            bash \
-            bcftools \
-            ca-certificates \
-            libgomp1 \
-            libstdc++6 \
-            minimap2 \
-            samtools \
-            tabix; then \
-        break; \
-      fi; \
-      if [ "$attempt" = "3" ]; then exit 1; fi; \
-      apt-get clean; \
-      rm -rf /var/lib/apt/lists/*; \
-      sleep 5; \
-    done; \
-    rm -rf /var/lib/apt/lists/*
-
+FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+ENV DEBIAN_FRONTEND=noninteractive PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 \
+    OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+    PATH=/opt/medaka/bin:${PATH} MEDAKA_HOME=/opt/medaka \
+    TAFFISH_ENV=TAFFISH TAFFISH_NAME=medaka
+RUN apt-get -o Acquire::Retries=3 update \
+ && apt-get -o Acquire::Retries=3 install -y --no-install-recommends \
+      bash curl ca-certificates libgomp1 libstdc++6 libbz2-1.0 liblzma5 libcurl4 libdeflate0 \
+      minimap2 samtools tabix \
+ && rm -rf /var/lib/apt/lists/*
 COPY --from=builder /opt/medaka /opt/medaka
-
-ENV PATH=/opt/medaka/bin:${PATH}
-ENV MEDAKA_HOME=/opt/medaka
-
-RUN set -eux; \
-    mkdir -p /usr/local/lib/python3.12/site-packages; \
-    printf "/opt/medaka/lib/python3.12/site-packages\n" > /usr/local/lib/python3.12/site-packages/taffish-medaka.pth; \
-    for exe in \
-      medaka \
-      medaka_consensus \
-      medaka_consensus_joint \
-      medaka_variant \
-      medaka_counts \
-      medaka_data_path \
-      medaka_version_report \
-      mini_align; do \
-      ln -sf "/opt/medaka/bin/${exe}" "/usr/local/bin/${exe}"; \
-    done
-
-RUN set -eux; \
-    test "$(python -c 'import medaka; print(medaka.__version__)')" = "${MEDAKA_VERSION}"; \
-    medaka --version 2>&1 | grep -F "${MEDAKA_VERSION}" >/dev/null; \
-    python -c 'import medaka, torch, pysam, mappy, spoa, parasail, pyabpoa; print(medaka.__version__)' | grep -Fx "${MEDAKA_VERSION}" >/dev/null; \
-    python -c 'import torch; assert not torch.cuda.is_available(); print(torch.__version__)' | grep -F "+cpu" >/dev/null; \
-    medaka --help 2>&1 | grep -F "usage: medaka" >/dev/null; \
-    medaka tools list_models 2>&1 | grep -F "Available:" >/dev/null; \
-    data="$(medaka_data_path)"; \
-    test -d "$data"; \
-    find "$data" -name '*_model_pt.tar.gz' | grep -F "_model_pt.tar.gz" >/dev/null; \
-    medaka_version_report >/tmp/taf-medaka-version-report.txt 2>&1; \
-    rm -f /tmp/taf-medaka-version-report.txt; \
-    command -v medaka_consensus >/dev/null; \
-    command -v medaka_variant >/dev/null; \
-    command -v medaka_consensus_joint >/dev/null; \
-    command -v mini_align >/dev/null; \
-    command -v samtools >/dev/null; \
-    command -v minimap2 >/dev/null; \
-    command -v bcftools >/dev/null; \
-    command -v bgzip >/dev/null; \
-    command -v tabix >/dev/null
-
-WORKDIR /root
-
-ENV TAFFISH_ENV=TAFFISH
-ENV TAFFISH_NAME=medaka
+COPY --from=builder /locks /opt/medaka/share/doc/medaka/locks
+COPY LICENSE /opt/medaka/share/doc/medaka/TAFFISH-LICENSE
+COPY docker/DEPENDENCY-NOTICES.txt /opt/medaka/share/doc/medaka/DEPENDENCY-NOTICES.txt
+COPY src/resource_validation.py src/resource_catalog.json src/MEDAKA-LICENSE.txt /opt/medaka/share/taffish/
+COPY docker/medaka-models docker/resource_fixture.py docker/test-resources.py docker/test-resource-safety.py \
+     docker/taf-medaka-smoke /opt/medaka/share/taffish/
+COPY docker/fixture/ /opt/medaka/share/taffish/fixture/
+COPY docker/taffish_medaka_resources.py /opt/medaka/lib/python3.12/site-packages/
+COPY docker/patch-resource-resolution.py /opt/medaka/share/taffish/
+RUN set -eu; \
+    /opt/medaka/bin/python /opt/medaka/share/taffish/patch-resource-resolution.py \
+      /opt/medaka/lib/python3.12/site-packages/medaka/models.py \
+      /opt/medaka/share/doc/medaka/resource-resolution.patch; \
+    cp /opt/medaka/share/taffish/MEDAKA-LICENSE.txt /opt/medaka/share/doc/medaka/LICENSE; \
+    /opt/medaka/bin/python -m pip freeze --all > /opt/medaka/share/doc/medaka/requirements.freeze.txt; \
+    dpkg-query -W > /opt/medaka/share/doc/medaka/debian-packages.txt; \
+    chmod 755 /opt/medaka/share/taffish/medaka-models /opt/medaka/share/taffish/taf-medaka-smoke; \
+    printf '%s\n' /opt/medaka/lib/python3.12/site-packages > /usr/local/lib/python3.12/site-packages/taffish-medaka.pth; \
+    for exe in medaka medaka_consensus medaka_consensus_joint medaka_variant medaka_counts medaka_data_path medaka_version_report mini_align bcftools; do \
+      ln -s "/opt/medaka/bin/$exe" "/usr/local/bin/$exe"; \
+    done; \
+    ln -s /opt/medaka/share/taffish/medaka-models /usr/local/bin/medaka-models; \
+    ln -s /opt/medaka/share/taffish/taf-medaka-smoke /usr/local/bin/taf-medaka-smoke
+# Build gates cover deterministic identity/imports/entry points only.
+# Inference and transaction/race tests run after build on native backends;
+# no QEMU-sensitive numerical or timing assertions are build requirements.
+RUN /opt/medaka/bin/python -c "import medaka, torch, pysam, mappy, spoa, parasail, pyabpoa; assert medaka.__version__ == '2.3.0'; assert torch.__version__ == '2.9.1+cpu' and torch.version.cuda is None" \
+ && /opt/medaka/bin/python -m pip check \
+ && medaka --help >/dev/null \
+ && medaka-models --help >/dev/null
+WORKDIR /tmp
