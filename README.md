@@ -8,6 +8,14 @@ medaka uses Oxford Nanopore reads to polish consensus sequences and call haploid
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+Medaka 2.3.0 defaults to `medaka` and runs on CPU. The image includes four models for R10.4.1, with HAC 6.1.0 and SUP 5.2.0 for consensus and HAC and SUP 5.0.0 for variants.
+
+- `medaka_consensus`, `medaka_consensus_joint` and `medaka_variant` provide consensus and variant workflows. The force option can overwrite previous outputs.
+- Utilities include `mini_align`, `medaka_counts`, `medaka_data_path` and `medaka_version_report`.
+- `medaka-models` installs and verifies selected extra models. The catalog also lists models absent from the image. Analysis never downloads missing models automatically.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
