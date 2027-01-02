@@ -2,9 +2,14 @@
 
 medaka uses Oxford Nanopore reads to polish consensus sequences and call haploid variants.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+medaka is developed by the [medaka project](https://github.com/nanoporetech/medaka). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `medaka` · `2.3.0-r1` · [Upstream](https://github.com/nanoporetech/medaka) · [TAFFISH Hub](https://taffish.github.io/en/apps/medaka/2.3.0-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `medaka` · `2.3.0-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/medaka/2.3.0-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/medaka) and [GHCR](https://github.com/taffish/medaka/pkgs/container/medaka).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
